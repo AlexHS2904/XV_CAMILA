@@ -37,8 +37,8 @@
     id('heroPass').textContent = pass.nombre + ' · ' + tickets(pass.boletos);
     id('heroPass').hidden = false;
     id('summaryGuest').textContent = pass.nombre;
-    id('summaryCount').textContent = pass.boletos;
-    id('summaryLabel').textContent = pass.boletos === 1 ? 'boleto asignado' : 'boletos asignados';
+    id('summaryCount').replaceChildren(...Array.from({length:pass.boletos}, () => id('summaryTicketTemplate').content.cloneNode(true)));
+    id('summaryLabel').textContent = tickets(pass.boletos) + (pass.boletos === 1 ? ' asignado' : ' asignados');
     for (const name of ['summaryCount','summaryLabel','openRsvp']) id(name).hidden = false;
     id('ticketGuestTitle').textContent = pass.nombre;
     id('ticketTableBadge').textContent = pass.mesa;
