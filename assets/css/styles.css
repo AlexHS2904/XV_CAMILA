@@ -228,6 +228,36 @@ footer {
   background-color: #EAEEF2;
   background-image: var(--paper-blue-gray);
 }
+/* El total se anuncia una sola vez; los tickets son una representación visual. */
+#boletos-rsvp #summaryGuest {
+  max-width: 560px;
+  margin: 0 auto;
+  overflow-wrap: anywhere;
+}
+#boletos-rsvp .ticket-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  max-width: 328px;
+  margin: 10px auto 8px;
+  color: #154c99;
+}
+#boletos-rsvp .ticket-icon {
+  display: block;
+  flex: 0 0 auto;
+  width: 76px;
+  height: 48px;
+}
+#boletos-rsvp #summaryLabel {
+  margin: 0;
+  color: #56616b;
+  line-height: 1.5;
+}
+@media (max-width: 480px) {
+  #boletos-rsvp .ticket-icons { max-width: 280px; }
+  #boletos-rsvp .ticket-icon { width: 64px; height: 40px; }
+}
 #confirmar-asistencia {
   background-color: #E8E2D9;
   background-image: var(--paper-beige);
