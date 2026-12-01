@@ -217,7 +217,9 @@ Repositorio existente: https://github.com/AlexHS2904/XV_CAMILA
 
 GitHub Pages está configurado con **main / (root)**. Cada push a `main` activa automáticamente `pages-build-deployment` y publica en https://alexhs2904.github.io/XV_CAMILA/.
 
-Esta actualización se entrega en la rama `revision/supabase-camila`, para revisión antes de publicar. El historial y la configuración de despliegue se conservan. **Fusionar esta rama a `main` publicará automáticamente**; no se ha realizado despliegue manual ni cambiado la fuente de Pages.
+El destino definitivo aprobado es **GitHub Pages**: [invitación](https://alexhs2904.github.io/XV_CAMILA/) y [panel administrativo](https://alexhs2904.github.io/XV_CAMILA/admin.html). El desarrollo aprobado se conserva en `revision/supabase-camila` y se integra en `main` mediante un commit de fusión, sin reescribir ni condensar el historial. **El push a `main` activa automáticamente la publicación**. Vercel no forma parte de este despliegue.
+
+Genera los enlaces y exportaciones definitivos desde el panel público. La configuración usa su mismo dominio y conserva `/XV_CAMILA/`; no requiere cambiar credenciales ni añadir secretos. Las exportaciones, capturas y registros de pruebas permanecen fuera de Git. La imagen local usada como referencia del boleto también se excluye: el recurso servido es un SVG integrado en `index.html`.
 
 La versión fuente se tomó de `XV_CAMILA 3`. Se conservan sus estilos públicos, imágenes, audio, animaciones, galería y JavaScript visual. Esta revisión rediseña el panel y agrega una sección de confirmación con estilos aislados, sin rediseñar la invitación existente.
 

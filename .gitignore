@@ -6,3 +6,5 @@ node_modules/
 test-results/
 supabase/.temp/
 supabase/.branches/
+# Referencia visual local; el sitio utiliza el SVG integrado en index.html.
+/assets/images/Imagen de ChatGPT 30 nov 2026, 10_42_45 p.m.png
