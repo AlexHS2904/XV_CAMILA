@@ -508,7 +508,7 @@ footer {
 @media (max-width: 767px) {
   #inicio #heroMainImg { object-position: 45% 18%; }
 }
-.memorial-cross { font-size: 1.04em; vertical-align: .12em; }
+.memorial-cross { font-size: 1.35em; vertical-align: .12em; }
 .dress-reservation { font-size: 1.125rem; line-height: 1.6; padding-top: 1rem; border-top: 1px solid rgba(138, 180, 225, .5); }
 #portraitImg1, #portraitImg2 { object-position: 50% 20%; }
 #portraitImg3 { object-position: 50% 5%; }
