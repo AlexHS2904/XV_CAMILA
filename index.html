@@ -6,12 +6,13 @@
 <meta name="referrer" content="no-referrer"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Mis XV Años — Camila | 20 de Febrero de 2027</title>
+<link rel="icon" type="image/webp" href="assets/images/camila-emblema.webp?v=3"/>
 
 <!-- La portada es la imagen principal (LCP): se solicita antes del CSS. -->
-<link rel="preload" as="image" href="assets/images/sesion-xv/camila-3348-1024.webp"
-      imagesrcset="assets/images/sesion-xv/camila-3348-640.webp 640w, assets/images/sesion-xv/camila-3348-1024.webp 1024w, assets/images/sesion-xv/camila-3348-1440.webp 1440w"
+<link rel="preload" as="image" href="assets/images/camila-1745-1024.webp"
+      imagesrcset="assets/images/camila-1745-640.webp 640w, assets/images/camila-1745-1024.webp 1024w, assets/images/camila-1745-1440.webp 1440w"
       imagesizes="(max-width: 767px) max(100vw, 65vh), 432px" fetchpriority="high"/>
-<link rel="stylesheet" href="assets/css/styles.css?v=4"/>
+<link rel="stylesheet" href="assets/css/styles.css?v=5"/>
 <link rel="stylesheet" href="assets/css/confirmation.css?v=21731feaf895"/>
 </head>
 <body class="selection:bg-royal-200 selection:text-royal-900">
@@ -50,10 +51,10 @@
 </div>
 </div>
 <!-- Audio Callout like ednayroberto.com -->
-<!-- Música real del vals: coloca vals.mp3 en assets/audio/ antes de publicar. -->
-<audio id="bgMusic" src="assets/audio/vals.mp3" preload="none" loop></audio>
+<!-- Música de fondo: piano, con reproducción iniciada por el visitante. -->
+<audio id="bgMusic" src="assets/audio/piano.mp3" preload="none" loop></audio>
 <div class="pt-2 flex items-center justify-center lg:justify-start gap-3 text-xs text-royal-600">
-<button class="inline-flex items-center gap-2 text-royal-600 hover:text-royal-800 font-medium underline underline-offset-4" id="btnHeroMusic" type="button"><span aria-hidden="true" id="musicWaves"><svg aria-hidden="true" fill="none" height="21" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24" width="21"><path d="M9 18V5l11-2v13M9 8l11-2"></path><ellipse cx="6" cy="18" rx="3" ry="2"></ellipse><ellipse cx="17" cy="16" rx="3" ry="2"></ellipse></svg></span><span id="musicLabel">Escucha mi vals</span></button>
+<button class="inline-flex items-center gap-2 text-royal-600 hover:text-royal-800 font-medium underline underline-offset-4" id="btnHeroMusic" type="button"><span aria-hidden="true" id="musicWaves"><svg aria-hidden="true" fill="none" height="21" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24" width="21"><path d="M9 18V5l11-2v13M9 8l11-2"></path><ellipse cx="6" cy="18" rx="3" ry="2"></ellipse><ellipse cx="17" cy="16" rx="3" ry="2"></ellipse></svg></span><span id="musicLabel">Escucha la música</span></button>
 </div>
 </div>
 <!-- Right Column: Main Quinceañera Portrait with Floral Arch Frame -->
@@ -66,10 +67,10 @@
 <!-- Main Hero Photo Card -->
 <div class="relative rounded-t-[180px] rounded-b-3xl overflow-hidden border-8 border-white shadow-2xl bg-cream-100 aspect-[3/4] hero-arch">
 <img class="w-full h-full object-cover" id="heroMainImg" loading="eager" fetchpriority="high"
-     src="assets/images/sesion-xv/camila-3348-1024.webp"
-     srcset="assets/images/sesion-xv/camila-3348-640.webp 640w, assets/images/sesion-xv/camila-3348-1024.webp 1024w, assets/images/sesion-xv/camila-3348-1440.webp 1440w"
-     sizes="(max-width: 767px) max(100vw, 65vh), 432px" width="1024" height="1536"
-     alt="Camila con tiara, vestido azul marino de un hombro y un ramo de flores blancas y azules." decoding="async"/>
+     src="assets/images/camila-1745-1024.webp"
+     srcset="assets/images/camila-1745-640.webp 640w, assets/images/camila-1745-1024.webp 1024w, assets/images/camila-1745-1440.webp 1440w"
+     sizes="(max-width: 767px) max(100vw, 65vh), 432px" width="1024" height="1442"
+     alt="Camila con tiara y vestido azul marino, mirando su ramo de flores blancas y azules." decoding="async"/>
 <div class="absolute inset-0 bg-gradient-to-t from-royal-900/50 via-transparent to-transparent"></div>
 <div class="absolute bottom-4 left-4 right-4 flex items-end justify-between text-white">
 <div>
@@ -142,7 +143,7 @@
 <div class="space-y-1 font-editorial text-2xl sm:text-3xl text-royal-800">
 <p id="displayGodmotherName">Alma Rosa Vásquez Castillo</p>
 <p class="font-cursive text-2xl text-royal-400">&amp;</p>
-<p id="displayGodfatherName">José Rojas Ortega</p>
+<p><span id="displayGodfatherName">José Rojas Ortega</span>&nbsp;<span class="memorial-cross" aria-label="En memoria">†</span></p>
 </div>
 <p class="text-xs text-royal-500 pt-2">Por acompañarme e iluminar mi camino en esta nueva etapa.</p>
 </div>
@@ -467,10 +468,11 @@
 <div class="floral-card rounded-3xl p-8 text-center space-y-5 layout-attr-1" data-reveal="soft" id="dressCard">
 <span class="text-xs uppercase tracking-[0.25em] text-sage-700 font-semibold">Código de Vestimenta</span>
 <h3 class="font-editorial text-3xl font-semibold text-royal-800">Etiqueta Formal</h3>
-<p class="text-xs sm:text-sm text-royal-600 leading-relaxed">Elige el color que más te guste. Lo único que te pedimos es vestir de <strong>etiqueta formal</strong>.</p>
-<!-- Extracted Palette from User's Uploaded Images -->
+<p class="text-xs sm:text-sm text-royal-600 leading-relaxed">Te pedimos vestir de <strong>etiqueta formal</strong>.</p>
+<p class="dress-reservation font-editorial text-royal-800">El color azul, en todas sus tonalidades, estará reservado exclusivamente para la quinceañera.</p>
+<!-- Paleta visual de la celebración; los tonos azules están reservados. -->
 <div class="pt-2 space-y-2">
-<span class="text-[11px] uppercase tracking-widest text-royal-500 block">Una paleta para inspirarte, sin colores reservados</span>
+<span class="text-[11px] uppercase tracking-widest text-royal-500 block">Los colores de mi celebración</span>
 <div class="flex items-center justify-center gap-3 pt-1">
 <div class="text-center">
 <button aria-label="Azul Real" aria-pressed="false" class="w-10 h-10 rounded-full bg-[#154C99] block mx-auto shadow-md border-2 border-white" data-color="#154C99" title="Azul Real" type="button"></button>
@@ -493,11 +495,15 @@
 <span class="text-[10px] text-royal-700 mt-1 block">Eucalipto</span>
 </div>
 </div>
-<p aria-live="polite" class="text-xs text-royal-600 pt-2" id="dressColorNote">Toca un color para ver una idea.</p>
+<p aria-live="polite" class="text-xs text-royal-600 pt-2" id="dressColorNote">Toca un color para conocer su indicación.</p>
 </div>
 </div>
 <!-- Lluvia de Sobres & Mesa de Regalos Card -->
-<div class="floral-card rounded-3xl p-8 text-center space-y-5 flex flex-col justify-between layout-attr-10" data-reveal="soft"><div class="space-y-3"><span class="eyebrow">Un detalle con cariño</span><h3 class="font-editorial text-3xl">Mesa de regalos</h3><p class="text-sm leading-relaxed">Tu compañía es mi mejor regalo. Si deseas obsequiarme algo especial, aquí encontrarás mi mesa de regalos.</p></div><svg aria-label="Caja de regalo con listón" class="place-illustration" role="img" viewbox="0 0 230 210"><circle cx="115" cy="108" fill="#e7edf3" r="88"></circle><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M65 100H165V175H65Z M55 85H175V110H55Z M109 85V175 M121 85V175 M115 85C60 85 67 35 92 52C109 64 115 85 115 85 M115 85C170 85 163 35 138 52C121 64 115 85 115 85 M45 180H185"></path></g></svg><p class="text-xs text-royal-600">Próximamente compartiremos el enlace de la mesa de regalos.</p></div>
+<div class="floral-card rounded-3xl p-8 text-center space-y-5 flex flex-col justify-between layout-attr-10" data-reveal="soft"><div class="space-y-3"><span class="eyebrow">Un detalle con cariño</span><h3 class="font-editorial text-3xl">Mesa de regalos</h3><p class="text-sm leading-relaxed">Tu presencia es mi mejor regalo, pero si deseas tener un detalle conmigo, he preparado una mesa de regalos con mucho cariño.</p></div><svg aria-label="Caja de regalo con listón" class="place-illustration" role="img" viewbox="0 0 230 210"><circle cx="115" cy="108" fill="#e7edf3" r="88"></circle><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M65 100H165V175H65Z M55 85H175V110H55Z M109 85V175 M121 85V175 M115 85C60 85 67 35 92 52C109 64 115 85 115 85 M115 85C170 85 163 35 138 52C121 64 115 85 115 85 M45 180H185"></path></g></svg><div class="space-y-3">
+<h4 class="font-editorial text-2xl text-royal-800">Liverpool</h4>
+<p class="text-sm text-royal-600">Número de evento: 60064888</p>
+<a class="inline-flex items-center justify-center px-5 py-3 rounded-full bg-royal-600 hover:bg-royal-700 text-white text-xs uppercase tracking-widest font-medium transition shadow-md" href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60064888" target="_blank" rel="noopener noreferrer">Ver mesa de regalos</a>
+</div></div>
 </div>
 </section>
 <!-- FOTOS ENTRE SECCIONES (3): foto vertical final a todo el ancho -->
@@ -735,8 +741,8 @@
 <script src="assets/js/config.js" defer></script>
 <script src="assets/vendor/supabase-2.119.0.js" defer></script>
 <script src="assets/js/pases-api.js" defer></script>
-<script src="assets/js/app.js?v=5" defer></script>
+<script src="assets/js/app.js?v=6" defer></script>
 <script src="assets/js/invitado.js?v=a6d36a02ab25" defer></script>
-<script src="assets/js/gallery.js?v=3" defer></script>
+<script src="assets/js/gallery.js?v=4" defer></script>
 <script src="assets/js/animations.js?v=2" defer></script></body>
 </html>

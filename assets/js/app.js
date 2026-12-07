@@ -84,7 +84,7 @@
   function syncMusicButton() {
     const playing = Boolean(bgMusic && !bgMusic.paused && !bgMusic.ended);
     if (musicWaves) musicWaves.classList.toggle('playing', playing);
-    if (musicLabel) musicLabel.textContent = playing ? 'Pausar vals' : 'Escucha mi vals';
+    if (musicLabel) musicLabel.textContent = playing ? 'Pausar música' : 'Escucha la música';
     if (musicButton) musicButton.setAttribute('aria-pressed', String(playing));
   }
 
@@ -98,8 +98,8 @@
       await bgMusic.play();
     } catch (error) {
       syncMusicButton();
-      showToast('No se pudo reproducir el vals. Verifica assets/audio/vals.mp3.');
-      console.warn('No se pudo reproducir vals.mp3:', error);
+      showToast('No se pudo reproducir la música. Inténtalo de nuevo.');
+      console.warn('No se pudo reproducir piano.mp3:', error);
     }
   }
 
@@ -109,7 +109,7 @@
     });
     bgMusic.addEventListener('error', function() {
       syncMusicButton();
-      showToast('No se encontró el vals. Revisa assets/audio/vals.mp3.');
+      showToast('No se pudo cargar la música. Inténtalo de nuevo.');
     });
   }
 

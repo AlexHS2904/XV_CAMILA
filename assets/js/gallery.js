@@ -298,7 +298,7 @@ document.querySelectorAll('img[data-same-as]').forEach(function(img) {
 
       if (wasOn) {
         card.removeAttribute('data-selected-color');
-        if (note) note.textContent = 'Toca un color para ver una idea.';
+        if (note) note.textContent = 'Toca un color para conocer su indicación.';
         return;
       }
 
@@ -313,9 +313,9 @@ document.querySelectorAll('img[data-same-as]').forEach(function(img) {
       btn.setAttribute('aria-pressed', 'true');
 
       if (note) {
-        note.textContent = 'Vista previa: ' +
-          btn.getAttribute('aria-label') +
-          '. Toca de nuevo para quitar el color.';
+        note.textContent = selected === '#154C99' || selected === '#8AB4E1'
+          ? 'El color azul, en todas sus tonalidades, estará reservado exclusivamente para la quinceañera.'
+          : btn.getAttribute('aria-label') + ': una opción para tu vestimenta formal. Toca de nuevo para quitar el color.';
       }
     });
   });
