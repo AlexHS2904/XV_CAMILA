@@ -281,10 +281,10 @@ document.querySelectorAll('img[data-same-as]').forEach(function(img) {
 
   // Tonalidades diluidas para no comprometer el contraste del texto.
   var tints = {
-    '#154C99': 'rgba(21, 76, 153, .18)',
-    '#8AB4E1': 'rgba(138, 180, 225, .33)',
-    '#FAF7F2': 'rgba(192, 168, 138, .23)',
-    '#E8E2D9': 'rgba(177, 151, 117, .27)',
+    '#252423': 'rgba(37, 36, 35, .14)',
+    '#795746': 'rgba(121, 87, 70, .21)',
+    '#777471': 'rgba(119, 116, 113, .22)',
+    '#CBB795': 'rgba(203, 183, 149, .30)',
     '#6B8473': 'rgba(107, 132, 115, .27)'
   };
 
@@ -306,16 +306,14 @@ document.querySelectorAll('img[data-same-as]').forEach(function(img) {
 
       card.style.setProperty(
         '--dress-tint',
-        tints[selected] || 'rgba(138, 180, 225, .20)'
+        tints[selected] || 'transparent'
       );
 
       card.setAttribute('data-selected-color', selected);
       btn.setAttribute('aria-pressed', 'true');
 
       if (note) {
-        note.textContent = selected === '#154C99' || selected === '#8AB4E1'
-          ? 'El color azul, en todas sus tonalidades, estará reservado exclusivamente para la quinceañera.'
-          : btn.getAttribute('aria-label') + ': una opción para tu vestimenta formal. Toca de nuevo para quitar el color.';
+        note.textContent = btn.getAttribute('aria-label') + ': una opción para tu vestimenta formal. Toca de nuevo para quitar el color.';
       }
     });
   });

@@ -171,8 +171,8 @@ html{overflow-x:clip}
 #portraitTrack{overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
 .portrait-controls button{background:#fff;color:#154c99;cursor:pointer;touch-action:manipulation}
 .portrait-controls button:disabled{opacity:.35;cursor:default}
-#dressCard [data-color]{cursor:pointer;touch-action:manipulation;transition:transform .2s ease}
-#dressCard [data-color][aria-pressed=true]{transform:scale(1.12);outline:2px solid #154c99;outline-offset:3px}
+#dressCard [data-color]{background-color:var(--swatch-color);cursor:pointer;touch-action:manipulation;transition:transform .2s ease}
+#dressCard [data-color][aria-pressed=true]{transform:scale(1.12);outline:2px solid #69625a;outline-offset:3px}
 @media(hover:none){.group:hover .group-hover\:scale-105{transform:none}}
 
 
