@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="170" viewBox="0 0 178 170" fill="none">
+  <g stroke="#103B78" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pastel de dos pisos con glaseado, velas y pedestal -->
+    <path d="M67 71c0-4 10-7 22-7s22 3 22 7-10 7-22 7-22-3-22-7Zm0 0v21c0 4 10 7 22 7s22-3 22-7V71"/>
+    <path d="M67 86c-9 1-14 4-14 7 0 5 16 9 36 9s36-4 36-9c0-3-5-6-14-7M53 93v28c0 5 16 9 36 9s36-4 36-9V93"/>
+    <path d="M67 80q5 8 10 2 6 10 12 2 6 8 12-2 5 6 10-2M53 102q6 10 12 4 6 11 12 3 6 10 12 2 6 8 12-2 6 8 12-3 6 6 12-4"/>
+    <path d="M76 66V54h4v11m7-1V49h4v15m7 1V54h4v12M78 50c-4-2-2-6 0-9 3 4 3 7 0 9Zm11-5c-4-2-2-6 0-9 3 4 3 7 0 9Zm11 5c-3-2-3-5 0-9 2 3 4 7 0 9Z"/>
+    <path d="M53 121c-5 1-8 4-8 6 0 5 20 9 44 9s44-4 44-9c0-2-3-5-8-6M83 136c0 6-4 9-10 12h32c-6-3-10-6-10-12M73 148c0 3 32 3 32 0"/>
+
+    <!-- Copas de champán inclinadas hacia el pastel -->
+    <g transform="rotate(15 39 92)">
+      <path d="M29 65c0-3 20-3 20 0 0 3-20 3-20 0Zm0 0v17c0 10 3 18 10 18s10-8 10-18V65M39 100v29m0 0-9 3c-2 2 20 2 18 0Z"/>
+      <path d="M30 78q9 4 18 0" stroke="#154C99" stroke-width="1.25"/>
+      <path d="M35 84h.1m7 5h.1m-6 5h.1" stroke-width="1.35"/>
+    </g>
+    <g transform="rotate(-15 139 92)">
+      <path d="M129 65c0-3 20-3 20 0 0 3-20 3-20 0Zm0 0v17c0 10 3 18 10 18s10-8 10-18V65M139 100v29m0 0-9 3c-2 2 20 2 18 0Z"/>
+      <path d="M130 78q9 4 18 0" stroke="#154C99" stroke-width="1.25"/>
+      <path d="M142 84h.1m-7 5h.1m6 5h.1" stroke-width="1.35"/>
+    </g>
+  </g>
+  <g stroke="#154C99" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M59 117c4 3 12 5 20 6m20 0c8-1 16-3 20-6M75 69c4-1 8-2 14-2m-9 28c6 1 12 1 18 0"/>
+    <path d="M21 53c3 0 5-2 5-6 0 4 2 6 5 6-3 0-5 2-5 6 0-4-2-6-5-6Zm126 0c3 0 5-2 5-6 0 4 2 6 5 6-3 0-5 2-5 6 0-4-2-6-5-6Z"/>
+    <path d="M56 49v7m-3.5-3.5h7m62-11v7m-3.5-3.5h7m-36-19v6m-3-3h6"/>
+  </g>
+</svg>
