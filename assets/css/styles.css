@@ -171,8 +171,6 @@ html{overflow-x:clip}
 #portraitTrack{overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
 .portrait-controls button{background:#fff;color:#154c99;cursor:pointer;touch-action:manipulation}
 .portrait-controls button:disabled{opacity:.35;cursor:default}
-#dressCard [data-color]{background-color:var(--swatch-color);cursor:pointer;touch-action:manipulation;transition:transform .2s ease}
-#dressCard [data-color][aria-pressed=true]{transform:scale(1.12);outline:2px solid #69625a;outline-offset:3px}
 @media(hover:none){.group:hover .group-hover\:scale-105{transform:none}}
 
 
@@ -274,10 +272,6 @@ footer {
   background-color: #FCFBF9;
   background-image: var(--paper-ivory);
   background-size: 720px auto;
-}
-/* Keep the selected dress-code swatch's animated color clearly visible. */
-#dressCard[data-selected-color] {
-  background-image: none;
 }
 
 /* =========================================================
@@ -511,7 +505,7 @@ footer {
 .memorial-cross { font-size: 1.35em; vertical-align: .12em; }
 .dress-reservation { font-size: 1.125rem; line-height: 1.6; padding-top: 1rem; border-top: 1px solid rgba(138, 180, 225, .5); }
 #portraitImg1, #portraitImg2 { object-position: 50% 20%; }
-#portraitImg3 { object-position: 50% 5%; }
+#portraitImg3 { object-position: 50% 42%; }
 
 /* Fondo de papel para las franjas de fotos */
 .photo-break{
@@ -549,25 +543,6 @@ footer {
 
 
 
-
-  #dressCard { position: relative; isolation: isolate; overflow: hidden; }
-  #dressCard::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    border-radius: inherit;
-    background: var(--dress-tint, transparent);
-    opacity: 0;
-    pointer-events: none;
-    z-index: 0;
-    transition: opacity .5s ease, background-color .5s ease;
-  }
-  #dressCard[data-selected-color]::before { opacity: 1; }
-  #dressCard[data-selected-color] { background-image: var(--paper-ivory); }
-  #dressCard > * { position: relative; z-index: 1; }
-  @media (prefers-reduced-motion: reduce) {
-    #dressCard::before { transition: none; }
-  }
 
 
 /* Estilos que anteriormente estaban dentro de atributos style */
